@@ -2,7 +2,8 @@ class Solution {
     public int majorityElement(int[] nums) {
         int cand=nums[0];
         int c=0;
-        for(int i=1;i<nums.length;i++){
+        int i=0;
+        while(i<nums.length){
             if(cand==nums[i]){
                 c++;
             }
@@ -12,6 +13,7 @@ class Solution {
             else{
                 c--;
             }
+            i++;
         }
         return cand;
     }
